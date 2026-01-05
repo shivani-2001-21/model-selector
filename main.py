@@ -1,5 +1,5 @@
 from recommender import model_selector
-
+import json
 
 def run(task: str):
     return {
@@ -8,6 +8,9 @@ def run(task: str):
     }
 
 if __name__ == "__main__":
-    task = "Generate code in sanskrit for sanskrit writing minority"
+    task = "writing code in sanskrit"
     result = run(task)
+    with open("result.txt", "a+", encoding="utf-8") as f:
+        f.write(str(result) + "\n\n")
+    f.close
     print(result)

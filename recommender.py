@@ -63,4 +63,4 @@ def model_selector(task):
         ]
     )
 
-    return response.choices[0].message
+    return response.choices[0].message.content
