@@ -1,7 +1,7 @@
 from recommender import model_selector
 import json
 
-def run(task: str):
+def run(task):
     return {
         "task": task,
         "model_recommendation": model_selector(task)
